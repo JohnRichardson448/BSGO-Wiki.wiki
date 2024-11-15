@@ -35,8 +35,9 @@ Visual Range: 200M<br>
 Advanced Upgrade Price: ![CubitsIcon](https://github.com/user-attachments/assets/a1781251-474c-4302-ba88-5934d450a413)30000 Cubits<br>
 
 ## Heavy Raider/Rhino
-TODO: add advanced upgrade price and stats
-Weapon Slots: 3br>
+TODO: add advanced upgrade price and stats<br>
+
+Weapon Slots: 3<br>
 Hull Slots: 2<br>
 Engine Slots: 2 (+1)<br>
 Computer Slots: 4<br>
