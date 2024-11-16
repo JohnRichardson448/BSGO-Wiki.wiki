@@ -85,11 +85,11 @@ Computer: Boosts weapon damage and avoidance
 ### Escort
 
 >UID: 2185141806<br>
->Avoidance: +3.7% --> 5.5%<br>
->Max Damage: +7.5% --> +11%<br>
->Min Damage: +7.5% --> +11%<br>
+>Avoidance: +5.6% --> 8.3% <br>
+>Max Damage: +11.3% --> +16.5% <br>
+>Min Damage: +11.3% --> +16.5% <br>
 >Target: Area<br>
->range: 0-1000<br>
+>range: 0-500<br>
 >Duration: 15 Sec<br>
 >Reload: 60 Sec --> 25 Sec<br>
 >Power cost: 40 <br>
@@ -98,13 +98,13 @@ Computer: Boosts weapon damage and avoidance
 ### Line
 
 >UID: 575911710 <br>
->Avoidance: +5.6% --> 8.3% <br>
->Max Damage: +11.3% --> +16.5% <br>
->Min Damage: +11.3% --> +16.5% <br>
+>Avoidance: +3.7% --> 5.5%<br>
+>Max Damage: +7.5% --> +11%<br>
+>Min Damage: +7.5% --> +11%<br>
 >Target: Area <br>
->range: 0-500 <br>
+>range: 0-1000 <br>
 >Duration: 10 Sec <br>
 >Reload: 60 Sec --> 25 Sec <br>
->Power cost: 40 <br>
+>Power cost: 62.5 <br>
 >Cost: ![CubitsIcon](https://github.com/user-attachments/assets/70ece1d0-c3b5-4cdd-8bd8-0b39338c22f1) 2000 Cubits ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 10000 Tylium <br>
 
