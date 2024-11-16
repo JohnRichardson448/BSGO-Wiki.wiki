@@ -108,3 +108,28 @@ Computer: Boosts weapon damage and avoidance
 >Power cost: 62.5 <br>
 >Cost: ![CubitsIcon](https://github.com/user-attachments/assets/70ece1d0-c3b5-4cdd-8bd8-0b39338c22f1) 2000 Cubits ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 10000 Tylium <br>
 
+## Cluster/Nexus/Plexus Hardening
+
+### Strike
+UID:3800907112
+Firewall Rating: +25 --> +60 <br>
+
+Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+
+## Emitter Cluster/Nexus/Plexus
+
+### Strike
+UID:2138138618
+Emitter Rating: +25 --> +60 <br>
+
+Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+
+## E-War Cluster/Nexus/Plexus
+
+### Strike
+UID:4114298824
+Firewall Rating: +12.5 --> +30 <br>
+Emitter Rating: +12.5 --> +30 <br>
+
+Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+
