@@ -139,3 +139,17 @@ Computer: Boosts weapon damage and avoidance
 >Power Cost 30 <br>
 >Power/Sec: 2.5pp/sec <br> 
 >Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057)450000 Tylium <br>
+
+## Capital Target Designator
+
+>UID:2886673422 <br>
+>Armor Value: 7.5% --> 11.5% <br> 
+>Avoidance: 7.5% --> 11.5% <br>
+>Critical Defense: 7.5% --> 11.5% <br>
+>Firewall Rating: 7.5% --> 11.5% <br>
+>Target: Selected <br>
+>Range: 0-4000 <br>
+>Duration: 30 Sec <br>
+>Reload: 60 Sec --> 35 Sec <br>
+>Power Cost: 480 <br>
+>Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057)250000 Tylium <br>
