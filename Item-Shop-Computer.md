@@ -113,14 +113,14 @@ Computer: Boosts weapon damage and avoidance
 ### Strike
 >UID:3800907112
 >Firewall Rating: +25 --> +60 <br>
->Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+>Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000 Tylium
 
 ## Emitter Cluster/Nexus/Plexus
 
 ### Strike
 >UID:2138138618
 >Emitter Rating: +25 --> +60 <br>
->Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+>Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000 Tylium
 
 ## E-War Cluster/Nexus/Plexus
 
@@ -128,5 +128,14 @@ Computer: Boosts weapon damage and avoidance
 >UID:4114298824 <br>
 >Firewall Rating: +12.5 --> +30 <br>
 >Emitter Rating: +12.5 --> +30 <br>
->Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
+>Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000 Tylium
 
+## Active DRADIS Array
+>UID:1159904495 <br>
+>Visual Range: +50% --> 100% <br>
+>Base DRADIS Range +65% --> 80.5% <br>
+>Maximum DRADIS Range +65% --> 80.5% <br>
+>Reload: 5 Sec <br>
+>Power Cost 30 <br>
+>Power/Sec: 2.5pp/sec <br> 
+>Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057)450000 Tylium <br>
