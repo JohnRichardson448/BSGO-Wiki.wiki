@@ -113,7 +113,6 @@ Computer: Boosts weapon damage and avoidance
 ### Strike
 >UID:3800907112
 >Firewall Rating: +25 --> +60 <br>
-
 >Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
 
 ## Emitter Cluster/Nexus/Plexus
@@ -121,15 +120,13 @@ Computer: Boosts weapon damage and avoidance
 ### Strike
 >UID:2138138618
 >Emitter Rating: +25 --> +60 <br>
-
 >Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
 
 ## E-War Cluster/Nexus/Plexus
 
 ### Strike
->UID:4114298824
+>UID:4114298824 <br>
 >Firewall Rating: +12.5 --> +30 <br>
 >Emitter Rating: +12.5 --> +30 <br>
-
 >Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057) 3000Tyl
 
