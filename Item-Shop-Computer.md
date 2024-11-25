@@ -153,3 +153,19 @@ Computer: Boosts weapon damage and avoidance
 >Reload: 60 Sec --> 35 Sec <br>
 >Power Cost: 480 <br>
 >Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057)250000 Tylium <br>
+
+
+## 'Gorgon' Viral Cluster/Nexus/Plexus
+Computer: Reduces enemy Speed, Boost Speed, and Turn Speed
+### Strike
+>UID: 4279901009 <br>
+>Boost Speed: -22.5% --> -33% <br>
+>Turn Speed: -45% --> -66% <br>
+>Speed: -45% --> -66% <br>
+>Target: Selected <br>
+>Range: 0-1000 <br>
+>Duration: 5 Sec <br>
+>Reload: 60 Sec --> 25 Sec <br>
+>Purchase Cost: ![tylium](https://github.com/user-attachments/assets/514c073d-4a4d-4d1c-9b4e-7ce054f80057)5000 Tylium <br>
+
+>
